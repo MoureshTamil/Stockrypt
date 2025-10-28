@@ -1,2 +1,1 @@
-# Stockrypt
-stock and crypto trading
+# stock-market
